@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUPY | A Cup For Every Moment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <div class="logo-box">
+                <img src="Pict/log1.png" alt="CUPY Logo">
+            </div>
+        </a>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <nav class="menu-list">
+            <a href="#home">Home</a>
+            <a href="#categories">Shop</a>
+            <a href="#videos">CUPY Moments</a>
+            <a href="#design">Design Your Own Cup</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Customer Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-icons">
+            <a href="#" id="cartToggle" class="nav-icon" title="Cart">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9" cy="21" r="1"></circle>
+        <circle cx="20" cy="21" r="1"></circle>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+    </svg>
+    <span id="cartCount">0</span>
+</a>
+
+            <a href="#" class="nav-icon" title="Favorites">
+                <span>♡</span>
+            </a>
+
+            <!-- Login Icon -->
+            <input type="checkbox" id="login-toggle" class="login-toggle">
+
+            <label for="login-toggle" class="nav-icon" title="Login">
+                <svg viewBox="0 0 24 24" width="1.6rem" height="1.6rem"
+                     fill="none" stroke="currentColor" stroke-width="1.5"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4"></circle>
+                    <path d="M5 21v-2a7 7 0 0 1 14 0v2"></path>
+                </svg>
+            </label>
+
+            <!-- Login Card -->
+            <div class="login-card">
+                <label for="login-toggle" class="login-close">×</label>
+                <h2>Create Your Account</h2>
+                <p>Welcome to CUPY!</p>
+                <form>
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" placeholder="Enter your full name" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    <button type="submit">Create Account</button>
+                </form>
+            </div>
+
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+    </header>
+    <!-- Hero Section -->
+  <section class="hero" id="home">
+        <div class="hero-content">
+            <h1><strong>CUPY</strong></h1>
+            <p class="subtitle">A CUP FOR EVERY MOMENT</p>
+            <p class="hero-description">
+                Beautiful cups for slow mornings, cozy evenings,<br>
+                and every little moment in between.
+            </p>
+        </div>
+        <div class="hero-actions">
+            <a href="#shop" class="hero-btn primary">Explore Collection →</a>
+        </div>
+        <p class="scroll-text">SCROLL TO DISCOVER ↓</p>
+    </section>
+    <!-- Shop Categories and Products -->
+    <main class="shop-area" id="shop">
+
+        <!-- Categories Section -->
+        <section class="categories" id="categories">
+            <div class="section-heading">
+                <p class="subtitle">EXPLORE OUR COLLECTION</p>
+                <h2>Shop By Category</h2>
+                <p>Find the perfect cup for your everyday moments.</p>
+            </div>
+
+            <div class="cafe-shelves">
+                <!-- الرف الأول (3 أقسام) -->
+                <div class="shelf-row">
+                    <div class="shelf-items">
+                        <a href="#single-cup-products" class="shelf-item">
+                            <div class="cup-frame">
+                                <img src="Pict/H3 (48).jpg" alt="Single Cup">
+                                <span class="cup-desc">Simple and stylish cups for your daily coffee moments.</span>
+                            </div>
+                            <div class="shelf-tag">
+                                <span class="tag-pin"></span>
+                                <h3>Single Cup</h3>
+                            </div>
+                        </a>
+
+                        <a href="#thermal-cups-products" class="shelf-item">
+                            <div class="cup-frame">
+                                <img src="Pict/H3 (5).jpg" alt="Thermal Cups">
+                                <span class="cup-desc">Reusable cups designed to keep your drinks hot or cold.</span>
+                            </div>
+                            <div class="shelf-tag">
+                                <span class="tag-pin"></span>
+                                <h3>Thermal Cups</h3>
+                            </div>
+                        </a>
+
+                        <a href="#boxes-products" class="shelf-item">
+                            <div class="cup-frame">
+                                <img src="Pict/E1 (18).jpg" alt="Cups in Boxes">
+                                <span class="cup-desc">Beautiful cup sets presented in elegant gift boxes.</span>
+                            </div>
+                            <div class="shelf-tag">
+                                <span class="tag-pin"></span>
+                                <h3>Cups in Boxes</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="wooden-plank"></div>
+                </div>
+
+                <!-- الرف الثاني (قسمان متمركزان) -->
+                <div class="shelf-row">
+                    <div class="shelf-items">
+                        <a href="#glass-cups-products" class="shelf-item">
+                            <div class="cup-frame">
+                                <img src="Pict/H5 (5).jpg" alt="Glass Cups">
+                                <span class="cup-desc">Elegant glass cups for coffee and other favorite drinks.</span>
+                            </div>
+                            <div class="shelf-tag">
+                                <span class="tag-pin"></span>
+                                <h3>Glass Cups</h3>
+                            </div>
+                        </a>
+
+                        <a href="#double-cup-products" class="shelf-item">
+                            <div class="cup-frame">
+                                <img src="Pict/E1 (7).jpg" alt="Double Cup">
+                                <span class="cup-desc">Double-wall cups with a modern and distinctive design.</span>
+                            </div>
+                            <div class="shelf-tag">
+                                <span class="tag-pin"></span>
+                                <h3>Double Cup</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="wooden-plank"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Single Cup Products -->
+        <section class="single-cup-products" id="single-cup-products">
+         <!-- Single Cup -->
+<div class="single-heading">
+    <a href="#categories" class="back-link">Back to Categories</a>
+    <p class="collection-kicker">✦ OUR COLLECTION ✦</p>
+    <h2>Single Cup</h2>
+    <p>Thoughtfully crafted, made for daily sips.</p>
+</div>
+
+            <div class="single-products">
+                <div class="single-product">
+                    <img src="Pict/H3 (49).jpg" alt="Single Cup">
+                    <div class="product-info">
+                        <h3>Classic Cup</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (58).jpg" alt="Classic Cup">
+                    <div class="product-info">
+                        <h3>Classic Cup</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (59).jpg" alt="Minimal Cup">
+                    <div class="product-info">
+                        <h3>Minimal Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (61).jpg" alt="Elegant Cup">
+                    <div class="product-info">
+                        <h3>Elegant Cup</h3>
+                        <p class="price">25 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (62).jpg" alt="Soft Cup">
+                    <div class="product-info">
+                        <h3>Soft Cup</h3>
+                        <p class="price">25 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (57).jpg" alt="Modern Cup">
+                    <div class="product-info">
+                        <h3>Modern Cup</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (29).jpg" alt="Daily Cup">
+                    <div class="product-info">
+                        <h3>Daily Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (33).jpg" alt="Pure Cup">
+                    <div class="product-info">
+                        <h3>Pure Cup</h3>
+                        <p class="price">15 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (39).jpg" alt="Coffee Cup">
+                    <div class="product-info">
+                        <h3>Coffee Cup</h3>
+                        <p class="price">14 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (38).jpg" alt="Beige Cup">
+                    <div class="product-info">
+                        <h3>Beige Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (28).jpg" alt="Signature Cup">
+                    <div class="product-info">
+                        <h3>Signature Cup</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/op1.jpg" alt="Signature Cup">
+                    <div class="product-info">
+                        <h3>Signature Cup</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glass Cups Products -->
+        <section class="glass-cups-products" id="glass-cups-products">
+       <!-- Glass Cups -->
+<div class="single-heading">
+    <a href="#categories" class="back-link">Back to Categories</a>
+    <p class="collection-kicker">✦ OUR COLLECTION ✦</p>
+    <h2>Glass Cups</h2>
+    <p>Crystal clarity for iced and layered pours.</p>
+</div>
+
+            <div class="single-products">
+                <div class="single-product">
+                    <img src="Pict/CLAS2 (2).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+              
+
+                <div class="single-product">
+                    <img src="Pict/H5 (3).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H4 (2).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H5 (2).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/cLASS1 (6).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/cLASS1 (3).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/cLASS1 (2).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/cLASS1 (4).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/cLASS1 (5).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/cLASS1 (1).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/CLAS2 (4).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div><div class="single-product">
+                    <img src="Pict/CLAS2 (1).jpg" alt="Glass Cup">
+                    <div class="product-info">
+                        <h3>Elegant Glass</h3>
+                        <p class="price">20 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                
+        </section>
+
+      <!-- Cups in Boxes Products -->
+<section class="boxes-products" id="boxes-products">
+    <div class="single-heading">
+        <a href="#categories" class="back-link">Back to Categories</a>
+        <p class="subtitle">✦ OUR COLLECTION ✦</p>
+        <h2>Gift Boxes</h2>
+        <p>Beautifully wrapped, thoughtfully chosen.</p>
+    </div>
+
+            <div class="single-products">
+                <div class="single-product">
+                    <img src="Pict/E1 (20).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Classic Box</h3>
+                        <p class="price">40 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (21).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Gift Box</h3>
+                        <p class="price">45 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (23).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (24).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (25).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (26).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (30).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (31).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (35).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (38).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (39).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (18).jpg" alt="Box Cup">
+                    <div class="product-info">
+                        <h3>Special Box</h3>
+                        <p class="price">50 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thermal Cups Products -->
+        <section class="thermal-cups-products" id="thermal-cups-products">
+           <!-- Thermal Cups -->
+<div class="single-heading">
+    <a href="#categories" class="back-link">Back to Categories</a>
+    <p class="collection-kicker">✦ OUR COLLECTION ✦</p>
+    <h2>Thermal Cups</h2>
+    <p>Warmth that stays with you on the move.</p>
+</div>
+
+            <div class="single-products">
+                <div class="single-product">
+                    <img src="Pict/H3 (1).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (2).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (13).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (7).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                  <div class="single-product">
+                    <img src="Pict/H3 (19).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="single-product">
+                    <img src="Pict/H3 (18).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (10).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/H3 (30).jpg" alt="Thermal Cup">
+                    <div class="product-info">
+                        <h3>Classic Thermal Cup</h3>
+                        <p class="price">35 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Double Cup Products -->
+        <section class="double-cup-products" id="double-cup-products">
+          <!-- Double Cup -->
+<div class="single-heading">
+    <a href="#categories" class="back-link">Back to Categories</a>
+    <p class="collection-kicker">✦ OUR COLLECTION ✦</p>
+    <h2>Double Cup</h2>
+    <p>Balanced pairings made for shared moments.</p>
+</div>
+
+            <div class="single-products">
+                <div class="single-product">
+                    <img src="Pict/E1 (4).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (5).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (6).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (7).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (9).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (47).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (44).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-product">
+                    <img src="Pict/E1 (45).jpg" alt="Double Cup">
+                    <div class="product-info">
+                        <h3>Classic Double Cup</h3>
+                        <p class="price">30 LYD</p>
+                        <div class="quantity">
+                            <button type="button">−</button>
+                            <span>0</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- Videos Section -->
+<section class="videos-section" id="videos">
+    <div class="section-heading videos-heading">
+        <p class="subtitle">──── ✦ ────</p>
+        <h2>CUPY Moments</h2>
+        <p>Little sips, beautiful moments.</p>
+    </div>
+
+    <div class="videos-container">
+        <div class="video-card">
+            <video autoplay muted loop playsinline  preload="metadata">
+                <source src="video/3.mp4" type="video/mp4">
+                المتصفح لا يدعم تشغيل الفيديو.
+            </video>
+            <span class="video-title">Cozy Evenings</span>
+        </div>
+
+        <div class="video-card">
+            <video autoplay muted loop playsinline  preload="metadata">
+                <source src="video/vid5.mp4" type="video/mp4">
+                المتصفح لا يدعم تشغيل الفيديو.
+            </video>
+            <span class="video-title">A Quiet Tea Break</span>
+        </div>
+
+        <div class="video-card">
+            <video autoplay muted loop playsinline  preload="metadata">
+                <source src="video/4.mp4" type="video/mp4">
+                المتصفح لا يدعم تشغيل الفيديو.
+            </video>
+            <span class="video-title">Slow Mornings</span>
+        </div>
+    </div>
+</section>
+
+        <!-- Design Your Own Cup -->
+        <section class="design-section" id="design">
+            <h2>Design Your Own Cup</h2>
+            <p class="design-description">
+                Create a cup that matches your style!
+            </p>
+
+            <div class="design-layout">
+                <div class="design-preview">
+                    <img src="Pict/Diz.jpg" alt="no">
+                </div>
+
+                <div class="design-form">
+                    <h3>Customize Your Cup</h3>
+
+                    <label for="cup-type">Cup Type</label>
+                    <select id="cup-type" name="cup-type">
+                        <option value="" selected disabled>Choose cup type</option>
+                        <option>Single Cup</option>
+                        <option>Thermal Cup</option>
+                        <option>Box Cup</option>
+                        <option>Glass Cup</option>
+                        <option>Double Cup</option>
+                    </select>
+
+                    <label for="cup-color">Cup Color</label>
+                    <select id="cup-color" name="cup-color">
+                        <option value="" selected disabled>Choose cup color</option>
+                        <option>Pink</option>
+                        <option>Brown</option>
+                        <option>Blue</option>
+                        <option>Cream</option>
+                        <option>Green</option>
+                        <option>Black</option>
+                    </select>
+
+                    <label for="cup-text">Text On Your Cup</label>
+                    <input type="text" id="cup-text" name="cup-text" placeholder="Write your text here">
+
+                    <button type="button" id="designSubmitBtn" class="design-submit">
+                        + Send Request
+                    </button>
+
+                    <div class="orders-crud-box">
+                        <h4>Saved Custom Orders</h4>
+                        <input type="text" id="orderSearch" placeholder="Search by name, phone, or cup..." />
+                        <ul id="ordersList" class="crud-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-us" id="about">
+            <div class="about-content">
+                <h2>About CUPY</h2>
+                <p class="about-slogan">A Cup For Every Moment</p>
+                <p class="about-description">
+                    At CUPY, we believe that every drink deserves
+                    a special cup. We offer a variety of beautiful
+                    and unique cups designed to add a little joy
+                    to your everyday moments.
+                </p>
+                <p class="about-description">
+                    Whether you love coffee, tea, or cold drinks,
+                    CUPY has something special for you.
+                    Choose your favorite style and make every
+                    moment yours!
+                </p>
+                <p class="about-ending">
+                    Your Style, Your Cup, Your Moment.
+                </p>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="reviews" id="reviews">
+            <div class="reviews-heading">
+                <h2>Customer Reviews</h2>
+                <p>What Our Customers Say About CUPY</p>
+            </div>
+
+            <div class="reviews-showcase">
+                <div class="reviews-left">
+                    <div class="reviews-container" id="reviewsContainer">
+                        <!-- التقييمات تظهر هنا تلقائياً من script.js -->
+                    </div>
+                </div>
+
+                <div class="reviews-right">
+                    <div class="giant-cup-wrapper">
+                        <svg class="cup-steam-svg" viewBox="0 0 260 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M95 85 C75 60, 115 40, 90 12" stroke="#B6A392" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M135 88 C155 58, 115 38, 140 8" stroke="#B6A392" stroke-width="2.8" stroke-linecap="round"/>
+                            <path d="M172 82 C158 62, 185 45, 168 20" stroke="#C9B7A6" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M62 36 L65 44 L73 47 L65 50 L62 58 L59 50 L51 47 L59 44 Z" stroke="#B6A392" stroke-width="1.5"/>
+                            <path d="M205 26 L207 32 L213 34 L207 36 L205 42 L203 36 L197 34 L203 32 Z" stroke="#B6A392" stroke-width="1.5"/>
+                        </svg>
+
+                        <div class="giant-cup-body">
+                            <div class="giant-cup-rim">
+                                <div class="giant-cup-coffee"></div>
+                            </div>
+
+                            <form id="reviewForm" class="review-crud-form">
+                                <input type="text" id="reviewerName" placeholder="Your Name" required>
+                                <input type="text" id="reviewerText" placeholder="Write your review..." required>
+                                <select id="reviewerStars">
+                                    <option value="★★★★★">★★★★★ (5)</option>
+                                    <option value="★★★★☆">★★★★☆ (4)</option>
+                                    <option value="★★★☆☆">★★★☆☆ (3)</option>
+                                    <option value="★★☆☆☆">★★☆☆☆ (2)</option>
+                                    <option value="★☆☆☆☆">★☆☆☆☆ (1)</option>
+                                </select>
+                                <button type="submit" id="reviewSubmitBtn" class="design-submit">+ Add Review</button>
+                            </form>
+                        </div>
+
+                        <div class="giant-cup-handle"></div>
+                        <div class="giant-cup-saucer"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="bottom-green-wrap">
+        <section class="contact-us" id="contact">
+            <h2>Contact Us</h2>
+            <p class="contact-description">Have a question or need help? We would love to hear from you!</p>
+            <div class="contact-info">
+                <p><strong>Email:</strong> cupy.store@email.com</p>
+                <p><strong>Phone:</strong> +218 91 000 0000</p>
+                <p><strong>Location:</strong> Libya</p>
+            </div>
+ <div class="social-links">
+    <a href="#" aria-label="CUPY on Facebook">
+        <span class="social-symbol" aria-hidden="true">f</span>
+        <span>CUPY</span>
+    </a>
+    <a href="#" aria-label="CUPY on Instagram">
+        <span class="social-symbol" aria-hidden="true">◎</span>
+        <span>CUPY</span>
+    </a>
+    <a href="#" aria-label="CUPY on TikTok">
+        <span class="social-symbol" aria-hidden="true">♪</span>
+        <span>CUPY</span>
+    </a>
+</div>
+        </section>
+
+        <footer class="footer">
+            <h3>CUPY</h3>
+            <p>A Cup For Every Moment</p>
+            <p class="copyright">© 2026 CUPY. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
