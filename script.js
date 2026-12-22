@@ -31,7 +31,7 @@ function initVideos() {
     }
 
     window.addEventListener("load", playAllVideos);
-    document.addEventListener("scroll", playAllVideos);
+    document.addEventListener("scroll", playAllVideos, { passive: true });
     document.addEventListener("pointerdown", playAllVideos);
 }
 
@@ -71,8 +71,10 @@ function renderOrders() {
             editOrderIdx = index;
 
             const submitBtn = document.getElementById("designSubmitBtn");
-            submitBtn.textContent = "🔄 Update Request";
-            submitBtn.classList.add("update-mode");
+            if (submitBtn) {
+                submitBtn.textContent = "🔄 Update Request";
+                submitBtn.classList.add("update-mode");
+            }
         });
 
         // زر الحذف
@@ -82,6 +84,15 @@ function renderOrders() {
         deleteBtn.className = "crud-btn-delete";
         deleteBtn.addEventListener("click", function () {
             orders.splice(index, 1);
+            if (editOrderIdx === index) {
+                editOrderIdx = null;
+                fillOrderForm("", "", "");
+                const submitBtn = document.getElementById("designSubmitBtn");
+                if (submitBtn) {
+                    submitBtn.textContent = "+ Send Request";
+                    submitBtn.classList.remove("update-mode");
+                }
+            }
             saveOrders();
             renderOrders();
         });
@@ -92,13 +103,60 @@ function renderOrders() {
         list.appendChild(li);
 
         i++;
-    }}
+    }
+}
 
+// 5. عرض التقييمات وإظهارها عند السكرول
+function renderReviews() {
+    const container = document.querySelector(".reviews-container");
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    let i = 0;
+    while (i < defaultReviews.length) {
+        const review = defaultReviews[i];
+        const card = document.createElement("div");
+        card.className = "review-card";
+        card.style.transitionDelay = (i * 0.12) + "s";
+        card.innerHTML =
+            '<div class="stars">' + review.stars + "</div>" +
+            '<p>"' + review.text + '"</p>' +
+            "<h3>" + review.name + "</h3>";
+        container.appendChild(card);
+        i++;
+    }
+
+    if (!("IntersectionObserver" in window)) {
+        container.querySelectorAll(".review-card").forEach(function (card) {
+            card.classList.add("is-visible");
+        });
+        return;
+    }
+
+    const observer = new IntersectionObserver(function (entries, obs) {
+        let i = 0;
+        while (i < entries.length) {
+            if (entries[i].isIntersecting) {
+                const cards = container.querySelectorAll(".review-card");
+                let j = 0;
+                while (j < cards.length) {
+                    cards[j].classList.add("is-visible");
+                    j++;
+                }
+                obs.unobserve(entries[i].target);
+            }
+            i++;
+        }
+    }, { threshold: 0.2 });
+
+    observer.observe(container);
+}
 
 // 6. حركة قسم About CUPY (تظهر وترد لما تطلعي من القسم)
 function initAboutReveal() {
     const aboutBox = document.querySelector(".about-content");
-    if (!aboutBox) return;
+    if (!aboutBox || !("IntersectionObserver" in window)) return;
 
     const observer = new IntersectionObserver(function (entries) {
         let i = 0;
@@ -115,7 +173,32 @@ function initAboutReveal() {
     observer.observe(aboutBox);
 }
 
-// 7. تشغيل كل شيء بعد تحميل الصفحة
+// 7. إظهار قسم الفيديوهات عند السكرول
+function initVideosSectionReveal() {
+    const videosSection = document.querySelector(".videos-section");
+    if (!videosSection) return;
+
+    if (!("IntersectionObserver" in window)) {
+        videosSection.classList.add("is-visible");
+        return;
+    }
+
+    const observer = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                videosSection.classList.add("is-visible");
+                obs.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.2,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    observer.observe(videosSection);
+}
+
+// 8. تشغيل كل شيء بعد تحميل الصفحة
 window.addEventListener("load", function () {
     // منع انتقال أيقونة السلة لأن نافذة السلة محذوفة
     const cartToggle = document.getElementById("cartToggle");
@@ -159,31 +242,7 @@ window.addEventListener("load", function () {
 
     initVideos();
     renderOrders();
+    renderReviews();
     initAboutReveal();
-});
-document.addEventListener("DOMContentLoaded", () => {
-    const videosSection = document.querySelector(".videos-section");
-    if (!videosSection) return;
-
-    if (!("IntersectionObserver" in window)) {
-        videosSection.classList.add("is-visible");
-        return;
-    }
-
-    const observer = new IntersectionObserver(
-        (entries, obs) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    videosSection.classList.add("is-visible");
-                    obs.unobserve(entry.target);
-                }
-            });
-        },
-        {
-            threshold: 0.2,
-            rootMargin: "0px 0px -40px 0px"
-        }
-    );
-
-    observer.observe(videosSection);
+    initVideosSectionReveal();
 });
